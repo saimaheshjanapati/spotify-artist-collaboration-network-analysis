@@ -1,0 +1,17 @@
+# Data Analysis and Numerical Computing
+pandas>=2.2,<3.0
+numpy
+
+# Graph and Network Analysis
+networkx==3.6.1
+scipy
+
+# Data Visualization
+matplotlib>=3.9
+
+# Data Processing and Machine Learning
+pyspark==4.3.0
+
+# Notebook Environment
+notebook
+ipykernel
